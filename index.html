@@ -1,5 +1,9 @@
 <!DOCTYPE html>
-<html lang="bn"><head><meta charset="utf-8">
+<html lang="bn"><head>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#1e7e34">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png"><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>English Preparation — SSC 1st & 2nd Paper</title>
 <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -5890,5 +5894,10 @@ window.SENT_PAIRS = {"U:Humayun Ahmed": {"title": "Humayun Ahmed", "pairs": [["H
   mo.observe(document.getElementById('app'),{childList:true,subtree:true});
   decorateImages();
 })();
+</script>
+<script>
+if ("serviceWorker" in navigator) {
+  navigator.serviceWorker.register("sw.js");
+}
 </script>
 </body></html>
